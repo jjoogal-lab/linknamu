@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* .dark 클래스로 다크모드를 켜고 끕니다 (ThemeToggle). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  @apply bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100;
+  font-family: "Pretendard", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
